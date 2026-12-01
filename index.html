@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matoshree Clinic | Dr. Jana Kolekar – Gynaecologist & Obstetrician, Virar</title>
+  <meta name="description" content="Matoshree Clinic – Care for Every Woman. Dr. Jana Kolekar, M.S. (Obs & Gyn) AYU, provides specialised obstetrics and gynaecology care in Virar East, Mumbai." />
+  <meta name="keywords" content="Matoshree Clinic, Dr Jana Kolekar, Gynaecologist Virar, Obstetrician Virar, Women Health Clinic, PCOD, Pregnancy Care, Ayurvedic Gynaecology" />
+  <meta name="author" content="Matoshree Clinic" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Matoshree Clinic | Dr. Jana Kolekar – Gynaecologist & Obstetrician" />
+  <meta property="og:description" content="Care for Every Woman. Speciality obstetrics and gynaecology practice in Virar East." />
+  <meta property="og:image" content="/images/matoshree_clinic_logo.png" />
+  <meta property="og:locale" content="en_IN" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Matoshree Clinic | Dr. Jana Kolekar" />
+  <meta name="twitter:description" content="Care for Every Woman. Gynaecology & obstetrics care in Virar." />
+  <meta name="twitter:image" content="/images/matoshree_clinic_logo.png" />
+
+  <link rel="icon" type="image/png" href="/images/matoshree_clinic_logo.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            rose: {
+              brand: '#C2185B',
+              deep: '#9C1248',
+              soft: '#F8E6EE',
+              mist: '#FDF5F8',
+              glow: '#E91E63'
+            },
+            ink: {
+              DEFAULT: '#2F2F2F',
+              soft: '#5A5A5A',
+              muted: '#7A7A7A'
+            }
+          },
+          fontFamily: {
+            display: ['Fraunces', 'Georgia', 'serif'],
+            sans: ['Sora', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 18px 50px rgba(194, 24, 91, 0.12)',
+            card: '0 12px 40px rgba(47, 47, 47, 0.08)'
+          }
+        }
+      }
+    }
+  </script>
+  
+<body class="font-sans text-ink bg-rose-mist antialiased">
+
+  <!-- Header -->
+  <header id="siteHeader" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 lg:h-24">
+        <a href="#home" class="flex items-center gap-2 shrink-0">
+          <img
+            src="/images/matoshree_clinic_logo.png"
+            alt="Matoshree Clinic logo"
+            class="logo-rounded h-12 sm:h-14 w-auto object-contain"
+            loading="lazy"
+          />
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-8 text-[15px] font-medium">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="tel:+918169379580" class="btn-header-call">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+            Call Now
+          </a>
+        </nav>
+
+        <button id="menuToggle" class="lg:hidden w-11 h-11 rounded-full bg-white/90 border border-rose-brand/15 flex items-center justify-center text-rose-brand" aria-label="Open menu" aria-expanded="false">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="lg:hidden hidden border-t border-rose-brand/10 bg-white/95 backdrop-blur-md">
+      <nav class="max-w-7xl mx-auto px-4 py-5 flex flex-col gap-4 text-base font-medium">
+        <a href="#home" class="mobile-nav-link py-2">Home</a>
+        <a href="#about" class="mobile-nav-link py-2">About</a>
+        <a href="#services" class="mobile-nav-link py-2">Services</a>
+        <a href="#contact" class="mobile-nav-link py-2">Contact</a>
+        <a href="tel:+918169379580" class="btn-header-call justify-center">
+          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          Call Now
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero-section">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+      <div class="hero-ring" aria-hidden="true"></div>
+      <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-32 pb-16 lg:py-28">
+        <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+          <div class="text-white" data-aos="fade-right" data-aos-duration="1000">
+            <p class="inline-flex items-center gap-2 text-sm tracking-[0.18em] uppercase text-white/85 mb-5">
+              <span class="w-8 h-px bg-white/70"></span>
+              Gynaecology &amp; Obstetrics
+            </p>
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.08] mb-4">
+              Matoshree Clinic
+            </h1>
+            <p class="font-display italic text-xl sm:text-2xl text-rose-soft mb-5">
+              Care for Every Woman
+            </p>
+            <p class="text-base sm:text-lg text-white/90 leading-relaxed max-w-xl mb-8">
+              Speciality obstetrics and gynaecology care with Dr. Jana Kolekar in Virar —
+              warm, personal guidance for every stage of a woman’s health journey.
+            </p>
+            <div class="flex flex-wrap gap-3 sm:gap-4">
+              <a href="tel:+918169379580" class="btn-primary">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                Call Now
+              </a>
+              <a href="#services" class="btn-outline-light">Explore Services</a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrap" data-aos="zoom-in" data-aos-duration="1000">
+            <img
+              src="/images/hero-newborn.jpg"
+              alt="Newborn care and maternity wellness at Matoshree Clinic"
+              loading="lazy"
+            />
+            <div class="hero-image-badge">
+              From pregnancy to newborn care — with gentle expertise
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="relative py-20 lg:py-28 overflow-hidden">
+      <div class="absolute inset-0 about-bg"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+          <div class="relative" data-aos="zoom-in" data-aos-duration="900">
+            <div class="about-photo-frame">
+              <img
+                src="/images/dr_jana_kolekar.jpg"
+                alt="Dr. Jana Kolekar, Gynaecologist & Obstetrician"
+                class="w-full h-full object-cover"
+                loading="lazy"
+              />
+            </div>
+            <div class="absolute -bottom-5 -right-3 sm:right-6 bg-white shadow-soft rounded-2xl px-5 py-4 max-w-[220px]" data-aos="fade-up" data-aos-delay="200">
+              <p class="font-display text-3xl text-rose-brand font-semibold leading-none">10+</p>
+              <p class="text-sm text-ink-soft mt-1">Years of clinical experience</p>
+            </div>
+          </div>
+
+          <div data-aos="fade-left" data-aos-duration="900">
+            <div class="about-panel mb-6">
+              <p class="section-eyebrow">About Us</p>
+              <h2 class="section-title mb-3">Meet Dr. Jana Kolekar</h2>
+              <p class="text-rose-brand font-semibold mb-3 text-sm sm:text-base">
+                M.S. (Obs &amp; Gyn) AYU &nbsp;|&nbsp; Reg. No. I-82467-A
+              </p>
+              <p class="text-ink-soft leading-relaxed mb-3">
+                Matoshree Clinic is a speciality obstetrics and gynaecology practice dedicated to
+                compassionate women’s healthcare. Under Dr. Jana Kolekar’s care, patients receive
+                attentive guidance from adolescence to pregnancy and beyond.
+              </p>
+              <p class="text-ink-soft leading-relaxed">
+                With a B.A.M.S. foundation and specialised Obs &amp; Gyn training, she blends modern
+                clinical practice with holistic Ayurvedic wellness for complete women’s health.
+              </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="info-box" data-aos="fade-up" data-aos-delay="50">
+                <h3>Education</h3>
+                <ul class="space-y-3 text-sm text-ink-soft">
+                  <li>
+                    <strong class="text-ink block mb-0.5">B.A.M.S. (2011–2015)</strong>
+                    Hon. Shri Annasaheb Dange Ayurved Medical College, Ashta, Sangli
+                  </li>
+                  <li>
+                    <strong class="text-ink block mb-0.5">M.S. Obs &amp; Gyn (2019–2022)</strong>
+                    Government Ayurved College, Osmanabad
+                  </li>
+                </ul>
+              </div>
+              <div class="info-box" data-aos="fade-up" data-aos-delay="120">
+                <h3>Experience</h3>
+                <ul class="space-y-2.5 text-sm text-ink-soft">
+                  <li><strong class="text-ink">2015–2016</strong> — Thane Civil Hospital</li>
+                  <li><strong class="text-ink">2017–2018</strong> — Private practice, Kandivali</li>
+                  <li><strong class="text-ink">2022–2023</strong> — Maternity nursing home, Mumbai</li>
+                  <li><strong class="text-ink">2024–Present</strong> — Matoshree Clinic, Virar</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section id="mission" class="py-20 lg:py-28 relative overflow-hidden">
+      <div class="absolute inset-0 mission-bg"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14" data-aos="fade-up">
+          <p class="section-eyebrow justify-center">Our Purpose</p>
+          <h2 class="section-title text-white">Mission &amp; Vision</h2>
+          <p class="mt-4 text-white/80">Guided by our promise — <em class="text-white">Care for Every Woman</em>.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+          <article class="mv-card" data-aos="fade-right" data-aos-duration="800">
+            <div class="mv-icon" aria-hidden="true">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M4.5 12.75l6 6 9-13.5"/></svg>
+            </div>
+            <h3 class="font-display text-3xl text-white mb-3">Our Mission</h3>
+            <p class="text-white/80 leading-relaxed">
+              To provide every woman with respectful, personalised obstetrics and gynaecology care —
+              supporting her health through adolescence, motherhood, menopause, and every stage in between,
+              with clinical excellence and genuine compassion.
+            </p>
+          </article>
+          <article class="mv-card" data-aos="fade-left" data-aos-duration="800">
+            <div class="mv-icon" aria-hidden="true">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <h3 class="font-display text-3xl text-white mb-3">Our Vision</h3>
+            <p class="text-white/80 leading-relaxed">
+              To be Virar’s most trusted destination for women’s health — where modern gynaecology
+              and thoughtful Ayurvedic wisdom come together, so every woman feels heard, cared for,
+              and empowered in her wellness journey.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose -->
+    <section class="py-16 lg:py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="text-center" data-aos="fade-up" data-aos-delay="0">
+            <div class="why-icon mx-auto mb-4">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Convenient Timings</h3>
+            <p class="text-sm text-ink-soft">Morning &amp; evening clinics so you can visit around your day.</p>
+          </div>
+          <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+            <div class="why-icon mx-auto mb-4">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Women-Centred Care</h3>
+            <p class="text-sm text-ink-soft">Gentle, confidential consultations focused on your comfort and trust.</p>
+          </div>
+          <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="why-icon mx-auto mb-4">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+              </svg>
+            </div>
+            <h3 class="font-semibold text-lg mb-2">Ayurveda + Modern Care</h3>
+            <p class="text-sm text-ink-soft">Specialist Obs &amp; Gyn training with Ayurvedic management options.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 lg:py-28 relative">
+      <div class="absolute inset-0 services-bg"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14" data-aos="zoom-in">
+          <p class="section-eyebrow justify-center">What We Offer</p>
+          <h2 class="section-title">Our Services</h2>
+          <p class="mt-4 text-ink-soft">Comprehensive women’s health services tailored to every stage of life.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
+          <article class="service-card" data-aos="fade-up">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/></svg></div>
+            <h3>Infertility Management</h3>
+            <p>Evaluation and supportive care for couples planning conception.</p>
+          </article>
+          <article class="service-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 4.5c2.5 2.2 6 4.8 6 8.2a6 6 0 11-12 0c0-3.4 3.5-6 6-8.2z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 11.5v3.2M10.5 13.2h3"/></svg></div>
+            <h3>Antenatal Checkups</h3>
+            <p>Regular pregnancy monitoring for mother and baby’s wellbeing.</p>
+          </article>
+          <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 8.5v4M12 15h.01"/></svg></div>
+            <h3>High-Risk Pregnancy</h3>
+            <p>Specialised management for complex and high-risk pregnancies.</p>
+          </article>
+          <article class="service-card" data-aos="fade-right">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M8 7V5a2 2 0 012-2h4a2 2 0 012 2v2m-9 0h12v12a2 2 0 01-2 2H9a2 2 0 01-2-2V7z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M9.5 12.5c1.2-1.5 3.8-1.5 5 0M9.5 16c1.2 1.2 3.8 1.2 5 0"/></svg></div>
+            <h3>Menstrual Disorder Care</h3>
+            <p>Irregular menses, PCOS/PCOD, heavy or scanty bleeding.</p>
+          </article>
+          <article class="service-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 3c.8 2.5 2.2 4 4.5 4.5C14.2 8 12.8 9.5 12 12c-.8-2.5-2.2-4-4.5-4.5C9.8 7 11.2 5.5 12 3z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M5 14.5c.6 1.8 1.6 2.9 3.3 3.3C6.6 18.2 5.5 19.3 5 21c-.6-1.7-1.6-2.8-3.3-3.2C3.4 17.4 4.4 16.3 5 14.5zM16.5 14c.5 1.5 1.3 2.4 2.8 2.8-.1 0-1.3.9-2.8 2.8-.5-1.5-1.3-2.4-2.8-2.8 1.5-.4 2.3-1.3 2.8-2.8z"/></svg></div>
+            <h3>PCOD &amp; Pregnancy Diet Plans</h3>
+            <p>Personalised nutrition guidance for PCOD and expectant mothers.</p>
+          </article>
+          <article class="service-card" data-aos="fade-left" data-aos-delay="100">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" stroke-width="1.7"/><circle cx="12" cy="12" r="3.2" stroke-width="1.7"/><path stroke-linecap="round" stroke-width="1.7" d="M12 4v2.2M12 17.8V20M4 12h2.2M17.8 12H20"/></svg></div>
+            <h3>Ovarian Cyst &amp; Fibroids</h3>
+            <p>Diagnosis and management of cysts, fibroids and related concerns.</p>
+          </article>
+          <article class="service-card" data-aos="fade-up">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M9 3.75h6A2.25 2.25 0 0117.25 6v14.25L12 17.5l-5.25 2.75V6A2.25 2.25 0 019 3.75z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M9.75 10.5l1.5 1.5 3-3"/></svg></div>
+            <h3>Cancer Screening</h3>
+            <p>Preventive screening including Pap smear for early detection.</p>
+          </article>
+          <article class="service-card" data-aos="zoom-in" data-aos-delay="50">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 21c-4.2-3.3-7-6.2-7-9.6A4.2 4.2 0 0112 7.5a4.2 4.2 0 017 3.9c0 3.4-2.8 6.3-7 9.6z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 10.2v3.2M10.4 11.8h3.2"/></svg></div>
+            <h3>Breast Disease Care</h3>
+            <p>Assessment and guidance for breast-related health concerns.</p>
+          </article>
+          <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 12a3.5 3.5 0 100-7 3.5 3.5 0 000 7z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M5.5 20.2c.8-3.2 3.3-5.2 6.5-5.2s5.7 2 6.5 5.2"/></svg></div>
+            <h3>Well Women Clinic</h3>
+            <p>Routine wellness checks for lasting reproductive health.</p>
+          </article>
+          <article class="service-card" data-aos="fade-right">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M8.5 10a2.5 2.5 0 100-5 2.5 2.5 0 000 5zM15.5 10a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M3.8 19c.6-2.4 2.4-4 4.7-4s4.1 1.6 4.7 4M10.8 19c.6-2.4 2.4-4 4.7-4s4.1 1.6 4.7 4"/></svg></div>
+            <h3>Adolescent &amp; Geriatric Checkup</h3>
+            <p>Age-appropriate care for young women and senior patients.</p>
+          </article>
+          <article class="service-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M4.5 13.5l3.2-3.2a2 2 0 012.8 0l1.2 1.2a2 2 0 002.8 0L19.5 6.5"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M16.5 6.5H19.5V9.5"/></svg></div>
+            <h3>Menopause &amp; Thyroid Care</h3>
+            <p>Support for menopausal changes and thyroid-related concerns.</p>
+          </article>
+          <article class="service-card" data-aos="fade-left" data-aos-delay="100">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 4.5c1.8 2.8 4.8 4.2 4.8 7.4a4.8 4.8 0 11-9.6 0c0-3.2 3-4.6 4.8-7.4z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 14.2c.9 0 1.6.7 1.6 1.6S12.9 17.4 12 17.4s-1.6-.7-1.6-1.6.7-1.6 1.6-1.6z"/></svg></div>
+            <h3>Ayurvedic Management</h3>
+            <p>Holistic Ayurvedic approaches alongside modern gynaecology.</p>
+          </article>
+          <article class="service-card" data-aos="fade-up">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M8 10.5a3.5 3.5 0 117 0c0 2.4-2.1 3.6-3.5 5.2-1.4-1.6-3.5-2.8-3.5-5.2z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M5 19h14M8.5 19v-1.2M15.5 19v-1.2"/></svg></div>
+            <h3>Pre-Conception Counselling</h3>
+            <p>Guidance to prepare for a healthy pregnancy journey.</p>
+          </article>
+          <article class="service-card" data-aos="zoom-in" data-aos-delay="50">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M8 11a3 3 0 100-6 3 3 0 000 6zM16 11a3 3 0 100-6 3 3 0 000 6z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M4.5 19c.7-2.6 2.6-4 5-4 .8 0 1.5.2 2.1.5M19.5 19c-.7-2.6-2.6-4-5-4-.5 0-1 .1-1.5.2"/><circle cx="12" cy="16.5" r="1.4" stroke-width="1.5"/></svg></div>
+            <h3>Contraception / Family Planning</h3>
+            <p>Informed choices for contraception and family planning.</p>
+          </article>
+          <article class="service-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-icon" aria-hidden="true"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M9 3.5h2.5v6.2c0 1.5-1.1 2.8-2.5 2.8S6.5 11.2 6.5 9.7V6.2A2.7 2.7 0 019 3.5z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M9 12.5v2.2c0 2.4 1.8 4.3 4.2 4.3H15"/><circle cx="16.5" cy="18.5" r="2" stroke-width="1.7"/></svg></div>
+            <h3>Lab Tests &amp; Leucorrhoea Care</h3>
+            <p>Urine &amp; blood tests with care for common infections.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 lg:py-28 relative overflow-hidden">
+      <div class="absolute inset-0 contact-section-bg"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14" data-aos="fade-up">
+          <p class="section-eyebrow justify-center">Get In Touch</p>
+          <h2 class="section-title">Contact Us</h2>
+          <p class="mt-4 text-ink-soft">Reach out for appointments or visit us at the clinic in Virar East.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-8 lg:gap-10 items-start">
+          <div class="contact-details-card" data-aos="fade-right" data-aos-duration="900">
+            <h3 class="font-display text-3xl text-ink mb-6">Matoshree Clinic</h3>
+            <ul class="space-y-5 text-ink-soft">
+              <li class="flex gap-4">
+                <span class="contact-icon">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+                </span>
+                <span>Shop No. 3, Govind Heritage, Narangi Bypass Rd, near G.M. Hotel, Virar East, Vasai-Virar, Maharashtra 401305</span>
+              </li>
+              <li class="flex gap-4">
+                <span class="contact-icon">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                </span>
+                <a href="tel:+918169379580">+91 81693 79580</a>
+              </li>
+              <li class="flex gap-4">
+                <span class="contact-icon">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                </span>
+                <a href="mailto:sargar75janabai@gmail.com" class="break-all">sargar75janabai@gmail.com</a>
+              </li>
+              <li class="flex gap-4">
+                <span class="contact-icon">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </span>
+                <div class="text-sm space-y-1.5">
+                  <p><strong class="text-ink">Mon – Sat:</strong> Morning 10:00 AM – 1:00 PM</p>
+                  <p><strong class="text-ink">Mon – Sat:</strong> Evening 6:00 PM – 9:00 PM</p>
+                  <p><strong class="text-ink">Sunday:</strong> Morning 11:00 AM – 1:00 PM</p>
+                  <p><strong class="text-ink">Sunday Evening:</strong> Closed</p>
+                </div>
+              </li>
+            </ul>
+
+            <div class="mt-8 map-frame" data-aos="zoom-in" data-aos-delay="150">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3761.6615496316304!2d72.8113162752154!3d19.470153781817224!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7a9ffb72da809%3A0xb7371534580bd177!2sMatoshree%20Clinic%20-%20Dr%20Jana%20Kolekar!5e0!3m2!1sen!2sin!4v1796007734661!5m2!1sen!2sin"
+                width="100%"
+                height="240"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                title="Matoshree Clinic location on Google Maps"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap" data-aos="fade-left" data-aos-duration="900">
+            <h3 class="font-display text-3xl text-ink mb-2">Book Appointment</h3>
+            <p class="text-sm text-ink-soft mb-6">Share your details and we will get back to you shortly.</p>
+
+            <form class="whatsappBookingForm space-y-4">
+              <div>
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" name="name" id="name" required placeholder="Your name" class="form-input" />
+              </div>
+              <div>
+                <label for="email" class="form-label">Email</label>
+                <input type="email" name="email" id="email" required placeholder="your@email.com" class="form-input" />
+              </div>
+              <div>
+                <label for="mobile" class="form-label">Mobile Number</label>
+                <input type="tel" name="mobile" id="mobile" required placeholder="10-digit mobile number" class="form-input" maxlength="10" inputmode="numeric" pattern="[0-9]{10}" title="Enter a 10-digit mobile number" />
+              </div>
+              <div>
+                <label for="service" class="form-label">Service</label>
+                <select name="service" id="service" required class="form-input">
+                  <option value="">Select a service</option>
+                  <option value="Infertility Management">Infertility Management</option>
+                  <option value="Antenatal Checkups">Antenatal Checkups</option>
+                  <option value="High-Risk Pregnancy">High-Risk Pregnancy</option>
+                  <option value="Menstrual Disorder Care">Menstrual Disorder Care</option>
+                  <option value="PCOD & Pregnancy Diet Plans">PCOD &amp; Pregnancy Diet Plans</option>
+                  <option value="Ovarian Cyst & Fibroids">Ovarian Cyst &amp; Fibroids</option>
+                  <option value="Cancer Screening / Pap Smear">Cancer Screening / Pap Smear</option>
+                  <option value="Breast Disease Care">Breast Disease Care</option>
+                  <option value="Well Women Clinic">Well Women Clinic</option>
+                  <option value="Adolescent / Geriatric Checkup">Adolescent / Geriatric Checkup</option>
+                  <option value="Menopause & Thyroid Care">Menopause &amp; Thyroid Care</option>
+                  <option value="Ayurvedic Management">Ayurvedic Management</option>
+                  <option value="Pre-Conception Counselling">Pre-Conception Counselling</option>
+                  <option value="Contraception / Family Planning">Contraception / Family Planning</option>
+                  <option value="Lab Tests & Leucorrhoea Care">Lab Tests &amp; Leucorrhoea Care</option>
+                  <option value="General Consultation">General Consultation</option>
+                </select>
+              </div>
+              <div>
+                <label for="message" class="form-label">Message</label>
+                <textarea name="message" id="message" rows="4" required placeholder="Preferred date/time or any note..." class="form-input resize-y min-h-[110px]"></textarea>
+              </div>
+              <button type="submit" class="btn-primary w-full justify-center">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-bg text-white pt-14 pb-10 lg:pt-16 lg:pb-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
+        <div>
+          <div class="footer-logo mb-4">
+            <img
+              src="/images/matoshree_clinic_logo.png"
+              alt="Matoshree Clinic"
+              loading="lazy"
+            />
+          </div>
+          <p class="text-sm text-white/75 leading-relaxed">
+            Matoshree Clinic — Care for Every Woman. Speciality obstetrics and gynaecology care
+            with Dr. Jana Kolekar in Virar East.
+          </p>
+          <div class="footer-social">
+  <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.75A4 4 0 003.75 7.75v8.5a4 4 0 004 4h8.5a4 4 0 004-4v-8.5a4 4 0 00-4-4h-8.5zm8.75 1.5a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.75a3.25 3.25 0 100 6.5 3.25 3.25 0 000-6.5z"/></svg>
+  </a>
+
+  <a href="https://www.facebook.com/people/Matoshree-Clinic-Dr-Jana-Kolekar/61597180736439/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5H16.8V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.6V14h2.5v8h3.4z"/></svg>
+  </a>
+
+  <a href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.94 8.5H3.75V20.25h3.19V8.5zM5.35 3.75a1.85 1.85 0 100 3.7 1.85 1.85 0 000-3.7zM20.25 13.08c0-3.55-1.9-5.2-4.43-5.2-2.04 0-2.95 1.12-3.46 1.91V8.5H9.2c.04.9 0 11.75 0 11.75h3.16v-6.56c0-.35.03-.7.13-1 .28-.7.92-1.42 2-1.42 1.41 0 1.97 1.07 1.97 2.65v6.33h3.19v-6.17z"/></svg>
+  </a>
+</div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="space-y-2.5 text-sm text-white/75">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#services" class="footer-link">Services</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <ul class="space-y-2.5 text-sm text-white/75">
+            <li><a href="#services" class="footer-link">Antenatal Checkups</a></li>
+            <li><a href="#services" class="footer-link">PCOD Management</a></li>
+            <li><a href="#services" class="footer-link">Infertility Care</a></li>
+            <li><a href="#services" class="footer-link">Cancer Screening</a></li>
+            <li><a href="#services" class="footer-link">Well Women Clinic</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Us</h4>
+          <ul class="space-y-3 text-sm text-white/75">
+            <li class="flex gap-3 items-start">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              </span>
+              <span>Shop No. 3, Govind Heritage, Narangi Bypass Rd, near G.M. Hotel, Virar East, Vasai-Virar, Maharashtra 401305</span>
+            </li>
+            <li class="flex gap-3 items-start">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              </span>
+              <a href="tel:+918169379580" class="footer-link">+91 81693 79580</a>
+            </li>
+            <li class="flex gap-3 items-start">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+              </span>
+              <a href="mailto:sargar75janabai@gmail.com" class="footer-link break-all">sargar75janabai@gmail.com</a>
+            </li>
+            <li class="flex gap-3 items-start">
+              <span class="footer-contact-icon" aria-hidden="true">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </span>
+              <span>Mon–Sat: 10 AM–1 PM &amp; 6 PM–9 PM<br />Sunday: 11 AM–1 PM (Evening Closed)</span>
+            </li>
+            
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row gap-3 justify-between text-xs text-white/65">
+        <p>&copy; <span id="year"></span> Matoshree Clinic. All rights reserved.</p>
+        <p>Dr. Jana Kolekar — Gynaecologist &amp; Obstetrician</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp — official-style icon -->
+  <a
+    href="https://wa.me/918169379580?text=Hi%2C%20enquiry%20from%20website"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    aria-label="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>
